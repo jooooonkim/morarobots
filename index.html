@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mora Robotics · Engineered Abundance</title>
+<meta name="description" content="Mora Robotics builds autonomous field robots for Korean dry fields. They fit down furrows no wheeled equipment can enter, built for a countryside running out of people to farm it.">
+<link rel="canonical" href="https://morarobotics.com/">
+<link rel="alternate" hreflang="en" href="https://morarobotics.com/">
+<link rel="alternate" hreflang="ko" href="https://morarobotics.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://morarobotics.com/">
+
+<meta property="og:title" content="Mora Robotics · Engineered Abundance">
+<meta property="og:description" content="A 275 mm furrow. A 205 mm machine.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://morarobotics.com/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%231E3A2B'/><g transform='translate(4,4) scale(0.3067)'><ellipse fill='none' stroke='%23EDEAE3' stroke-width='6.5' cx='150.5009' cy='150.0005' rx='109.06702' ry='109.06829' transform='matrix(1,0,-0.00334157,0.99999442,0,0)'/><path fill='%23EDEAE3' d='m 208.64376,65.214982 -54.77805,51.787538 v -0.001 l -8.00003,7.56336 v 22.05598 L 95.459456,108.94203 91.68501,106.1205 v 9.9875 40.37375 3.60082 l 8.000028,7.56336 46.180642,43.65987 v 0.37878 50.54162 h 8.00003 v -46.64831 -7.33909 -53.39777 l 33.18867,-31.37689 v -11.00863 l -33.18867,31.37688 v -15.82072 l 46.77802,-44.224695 v 40.236305 l -38.71908,36.60602 v 11.00863 l 38.71908,-36.60551 8.00003,-7.56336 V 116.45992 76.223613 Z M 99.685038,122.088 145.86568,156.60836 v 5.79603 11.38897 l -32.06212,-30.31185 v 11.00863 l 32.06212,30.31185 v 15.49466 L 99.685038,156.6373 Z'/></g></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="rail">
+  <div class="wrap">
+    <a class="mark" href="#top"><img class="mark-icon" src="assets/mark-field.svg" alt="" width="34" height="34"><b>MORA</b><span>茂羅</span></a>
+    <div class="rail-right">
+      <nav>
+        <a href="#why">Why now</a>
+        <a href="#field">The field</a>
+        <a href="#machine">The machine</a>
+        <a href="#vision">The farm</a>
+        <a href="#name">The name</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="lang"><a href="/" aria-current="true">EN</a><s>/</s><a href="/ko/" lang="ko">한국어</a></p>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="slogan">Mora Robotics · Engineered Abundance</p>
+      <h1>A 275 mm furrow.<br>A <em>205 mm</em> machine.</h1>
+      <p class="lede">Mora builds autonomous field robots for Korean dry fields. The worker picks straight into the machine. When it is full, it drives itself out, tips its load, and comes back.</p>
+      <p class="lede">It fits down rows no wheeled equipment can enter.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#machine">See the machine</a>
+        <a class="btn ghost" href="#contact">Talk to us</a>
+      </div>
+    </div>
+
+    <!-- SIGNATURE: true-scale section drawing. 2 SVG units = 1 mm. -->
+    <figure class="figure">
+      <svg viewBox="0 0 1000 1150" role="img" aria-labelledby="figtitle figdesc">
+        <title id="figtitle">Cross-section of the Mora Mk3 sitting inside a 275 mm furrow</title>
+        <desc id="figdesc">A scale section drawing. The furrow floor measures 275 mm across. The machine tracks measure 205 mm across, leaving 35 mm of clearance on each side. The ridges are 100 mm tall and the machine belly sits 76 mm above the furrow floor.</desc>
+        <defs>
+          <pattern id="hatch" width="14" height="14" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="14" stroke="#5E3826" stroke-width="3"/>
+          </pattern>
+        </defs>
+
+        <g>
+          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="#7A4A32"/>
+          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="url(#hatch)" opacity=".22"/>
+          <path d="M0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806" fill="none" stroke="#3F2418" stroke-width="4"/>
+        </g>
+
+        <g class="anim-machine">
+          <rect class="machine-shell" x="216" y="124" width="34" height="330" rx="4"/>
+          <rect class="machine-shell" x="750" y="124" width="34" height="330" rx="4"/>
+          <rect class="machine-shell" x="250" y="252" width="500" height="396" rx="5"/>
+          <line class="machine-part" x1="250" y1="316" x2="750" y2="316"/>
+          <rect class="machine-shell" x="385" y="648" width="230" height="200" rx="6"/>
+          <line class="machine-part" x1="337" y1="800" x2="663" y2="800"/>
+          <circle class="machine-shell" cx="337" cy="800" r="17"/>
+          <circle class="machine-shell" cx="663" cy="800" r="17"/>
+          <rect class="machine-shell" x="295" y="724" width="84" height="276" rx="10"/>
+          <rect class="machine-shell" x="621" y="724" width="84" height="276" rx="10"/>
+          <g stroke="#14181A" stroke-width="3">
+            <line x1="303" y1="1000" x2="303" y2="1012"/><line x1="325" y1="1000" x2="325" y2="1012"/>
+            <line x1="349" y1="1000" x2="349" y2="1012"/><line x1="371" y1="1000" x2="371" y2="1012"/>
+            <line x1="629" y1="1000" x2="629" y2="1012"/><line x1="651" y1="1000" x2="651" y2="1012"/>
+            <line x1="675" y1="1000" x2="675" y2="1012"/><line x1="697" y1="1000" x2="697" y2="1012"/>
+          </g>
+        </g>
+
+        <line class="centerline anim-dim" x1="500" y1="60" x2="500" y2="1120"/>
+
+        <g class="anim-dim">
+          <path class="dimline" d="M216,86 H784"/>
+          <path class="dimtick" d="M216,74 V98 M784,74 V98"/>
+          <text class="dimtext" x="500" y="66" text-anchor="middle">284</text>
+          <text class="dimunit" x="822" y="93">mm overall</text>
+
+          <path class="dimline" d="M120,806 V1000"/>
+          <path class="dimtick" d="M108,806 H132 M108,1000 H132"/>
+          <text class="dimtext" x="146" y="912">100</text>
+          <text class="dimunit" x="146" y="938">mm ridge</text>
+
+          <path class="dimline" d="M500,848 V1000"/>
+          <path class="dimtick" d="M488,848 H512 M488,1000 H512"/>
+          <text class="dimtext" x="524" y="932">76</text>
+          <text class="dimunit" x="524" y="956">mm belly</text>
+
+          <path class="dimline" d="M295,1058 H705"/>
+          <path class="dimtick" d="M295,1046 V1070 M705,1046 V1070"/>
+          <text class="dimtext" x="500" y="1050" text-anchor="middle">205</text>
+          <text class="dimunit" x="722" y="1065">mm track</text>
+
+          <path class="dimline" d="M225,1118 H775"/>
+          <path class="dimtick" d="M225,1106 V1130 M775,1106 V1130"/>
+          <text class="dimtext" x="500" y="1110" text-anchor="middle">275</text>
+          <text class="dimunit" x="792" y="1125">mm furrow</text>
+        </g>
+
+        <g class="hot anim-hot">
+          <path class="dimline" d="M225,968 H295"/>
+          <path class="dimtick" d="M225,956 V980 M295,956 V980"/>
+          <text class="dimtext" x="260" y="946" text-anchor="middle">35</text>
+          <path class="dimline" d="M705,968 H775"/>
+          <path class="dimtick" d="M705,956 V980 M775,956 V980"/>
+          <text class="dimtext" x="740" y="946" text-anchor="middle">35</text>
+        </g>
+      </svg>
+      <figcaption><span>Mora Mk3, section A–A</span><span>Scale 1:2.5</span></figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- ============ WHY NOW ============ -->
+<section id="why" class="band">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <p class="eyebrow">01. Why now</p>
+        <h2>The fields are emptying faster than anyone is replacing them.</h2>
+        <p>Korea has the lowest fertility rate in the world. In the countryside the arithmetic is starker still: more than half the people living on Korean farms are past 65, and roughly one farm operator in a hundred is under 40.</p>
+      </div>
+      <div>
+        <p>The culture points hard the other way. A generation was raised to sit the exam, move to Seoul, and take a job at a large company. Farming was never presented as a career with a ceiling. It was presented as what you do when the other path doesn't work out.</p>
+        <p>We don't think that reverses on its own, and persuading a generation to go back to the rows by hand is not a plan. The work itself has to change shape.</p>
+        <p class="kicker">Korean farming needs machines that work the rows, and the people who run them.</p>
+      </div>
+    </div>
+    <dl class="stats-light">
+      <div>
+        <dt>Farm population aged 65 or over</dt>
+        <dd>52<small>%</small></dd>
+      </div>
+      <div>
+        <dt>Farm operators under 40</dt>
+        <dd>~1<small>%</small></dd>
+      </div>
+      <div>
+        <dt>National fertility rate</dt>
+        <dd>0.75<small>births per woman</small></dd>
+      </div>
+    </dl>
+    <p class="note">Figures from Statistics Korea (통계청). Verify each against the current 농림어업조사 release before quoting.</p>
+  </div>
+</section>
+
+<!-- ============ THE FIELD ============ -->
+<section id="field">
+  <div class="wrap two-col">
+    <div>
+      <p class="eyebrow">02. The field</p>
+      <h2>No other machine fits in a furrow this narrow.</h2>
+      <p>Furrow and ridge dimensions vary by crop and by farm. There's no single number that covers every Korean dry field. But most field robotics proposals, including our own early draft, start from a similar rough range: furrows 400 to 600 mm wide, ridges 200 to 400 mm tall.</p>
+      <p>So we surveyed a range of dry-field crops ourselves. What we found ran narrower and flatter than that starting assumption: furrows closer to 275 mm, ridges closer to 100 mm. Roughly half the width, a quarter the height.</p>
+      <p>That gap is why the follow-and-discharge robots already certified in Korea are orchard-sized and wheeled. They're excellent machines, built for wider terrain. They can't enter a furrow this narrow.</p>
+    </div>
+    <div>
+      <table class="measure">
+        <thead><tr><th>Dimension</th><th>Assumed</th><th>Measured</th></tr></thead>
+        <tbody>
+          <tr><td>Furrow width</td><td class="assumed">400–600 mm</td><td class="actual">275 mm</td></tr>
+          <tr><td>Ridge height</td><td class="assumed">200–400 mm</td><td class="actual">100 mm</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Figures reflect a survey across several dry-field crop types. Exact dimensions vary by farm and crop.</p>
+      <p class="note">Mora runs <em>inside</em> the furrow, never straddling a ridge. At this height, straddling would push any machine past 500 mm wide and raise its centre of gravity enough to lose the slope stability that matters more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE MACHINE ============ -->
+<section id="machine" class="dark">
+
+    <div class="m3" data-machine3d>
+      <div class="m3-sticky">
+        <canvas aria-hidden="true"></canvas>
+        <div class="m3-load">Loading the machine…</div>
+        <div class="m3-caps">
+          <div class="m3-cap" data-stage="0">
+            <div class="wrap">
+              <span class="n">STAGE 01</span>
+              <h3>The whole machine</h3>
+              <p>795 mm end to end, 284 mm at its widest, 39.8 kg with a full bed. Small enough to lift into a truck without a ramp.</p>
+            </div>
+          </div>
+          <div class="m3-cap" data-stage="1">
+            <div class="wrap">
+              <span class="n">STAGE 02</span>
+              <h3>Four pods, rocking</h3>
+              <p>Each track pod pivots independently about its own apex axle, so all four stay loaded when the furrow floor is broken.</p>
+            </div>
+          </div>
+          <div class="m3-cap" data-stage="2">
+            <div class="wrap">
+              <span class="n">STAGE 03</span>
+              <h3>Bed up, gate open</h3>
+              <p>One linear actuator lifts the bed to 43°. The guillotine tailgate rises on two leadscrews and the load leaves at the rear.</p>
+            </div>
+          </div>
+          <div class="m3-cap" data-stage="3">
+            <div class="wrap">
+              <span class="n">STAGE 04</span>
+              <h3>Twenty components</h3>
+              <p>Two drive motors, one actuator, four identical pods. Every pod is the same part, so a spare fits any corner.</p>
+            </div>
+          </div>
+        </div>
+        <div class="m3-rail"><span></span></div>
+      </div>
+    </div>
+  <div class="wrap wide">
+    <p class="eyebrow">03. The machine</p>
+    <h2>Mora Mk3. Four rocking track pods, two motors, one job.</h2>
+    <p class="soft">Each of the four track pods pivots independently about its own axle, so all four stay loaded on broken ground. One motor per side drives both pods on that side through a toothed belt, and steering is differential. Cleated tracks put down 12.5 kPa. That's light enough not to compact the bed you're standing on.</p>
+    <dl class="specs">
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><line x1="4" y1="14" x2="24" y2="14"/><line x1="4" y1="9" x2="4" y2="19"/><line x1="24" y1="9" x2="24" y2="19"/></svg><dt>Track width</dt><dd>205<small>mm</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><line x1="5" y1="21" x2="23" y2="21"/><line x1="5" y1="8" x2="23" y2="8"/><line x1="14" y1="9" x2="14" y2="20"/><path d="M11,12 L14,8.5 L17,12"/><path d="M11,17 L14,20.5 L17,17"/></svg><dt>Belly clearance</dt><dd>76<small>mm</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><path d="M5,7 L23,7 L19,21 L9,21 Z"/></svg><dt>Bed volume</dt><dd>31.6<small>L</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><circle cx="14" cy="9" r="3"/><path d="M8.5,13 Q14,10.3 19.5,13 L18,22 Q14,24 10,22 Z"/></svg><dt>Mass, laden</dt><dd>39.8<small>kg</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><path d="M5,21 L23,21 L23,8 Z"/><path d="M11,21 Q8,19.3 9.86,17.49" stroke-dasharray="1.6 1.6"/></svg><dt>Slope limit</dt><dd>15<small>°</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><line x1="4" y1="22" x2="24" y2="22"/><rect x="9.5" y="15" width="9" height="5" rx="1.2"/><line x1="10" y1="13" x2="10.8" y2="15.3"/><line x1="14" y1="11" x2="14" y2="15"/><line x1="18" y1="13" x2="17.2" y2="15.3"/></svg><dt>Ground pressure</dt><dd>12.5<small>kPa</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><line x1="7" y1="21" x2="23" y2="21"/><line x1="7" y1="21" x2="18" y2="9"/><path d="M14,21 Q10,19.5 11.73,15.84" stroke-dasharray="1.6 1.6"/></svg><dt>Bed tilt</dt><dd>43<small>°</small></dd></div>
+      <div><svg class="spec-icon" viewBox="0 0 28 28"><rect x="4" y="11" width="13" height="7" rx="1.3"/><rect x="17" y="13.3" width="2" height="3" rx="0.5"/><path d="M10.83,23.95 Q4.58,22.85 3.15,16.66 M3.15,16.66 Q1.72,10.47 6.86,6.73 M6.86,6.73 Q12,3 17.44,6.27 M17.44,6.27 Q22.89,9.54 22.01,15.84 M22.01,15.84 Q21.12,22.13 14.98,23.77"/><path d="M16.88,21.97 L14.98,23.77 L17.53,24.39"/></svg><dt>Battery swap</dt><dd>&lt;60<small>sec</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="method">
+  <div class="wrap">
+    <p class="eyebrow">04. How it works</p>
+    <h2>Teach the route once. Then just pick.</h2>
+    <ol class="steps">
+      <li><svg class="step-icon" viewBox="0 0 28 28"><circle class="dot" cx="14" cy="16" r="2.2"/><path d="M9,12 Q14,6 19,12"/><path d="M5,8.5 Q14,2 23,8.5"/></svg><h3>It follows you</h3><p>A radio tag in your pocket keeps the machine at your heel. Two antennas set 618 mm apart give it both range and bearing, so it knows which way you are, not just how far.</p></li>
+      <li><svg class="step-icon" viewBox="0 0 28 28"><path d="M14,4 L14,15"/><path d="M10,11 L14,15.5 L18,11"/><path d="M6,17 L22,17 L20,25 L8,25 Z"/></svg><h3>You pick into it</h3><p>No basket, no transfer, no bending twice. The bed is the container you were going to fill anyway.</p></li>
+      <li><svg class="step-icon" viewBox="0 0 28 28"><path d="M5,20 Q14,20 14,12 Q14,5 21,5"/><path d="M18,2.5 L21.5,5 L18,7.5"/></svg><h3>It drives itself out</h3><p>Once the bed is loaded it runs the route you taught it on the first pass, out of the row to the collection point.</p></li>
+      <li><svg class="step-icon" viewBox="0 0 28 28"><g transform="rotate(-18 9.5 19)"><rect x="3" y="15" width="13" height="8" rx="1.2"/></g><path d="M11,4 Q26,2 25,13"/><path d="M23.68,9.87 L25,13 L26.87,10.16"/></svg><h3>It tips and returns</h3><p>The bed lifts to 43°, the tailgate opens, the load goes. Then it comes back and finds you again.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PAYLOAD FRAMING ============ -->
+<section class="band">
+  <div class="wrap two-col">
+    <div>
+      <p class="eyebrow">05. On capacity</p>
+      <p class="pull">The bed <em>is</em> the basket.</p>
+    </div>
+    <div>
+      <p>Mora carries 11 kg a trip. That's less than one worker's basket. Set against a 300 kg orchard hauler, it sounds like a weakness. Here's the arithmetic.</p>
+      <p>A round trip on a 50 m row takes about four minutes. That is roughly 120 cycles in a working day and comfortably more than a tonne moved, which is more than one picker harvests. The machine is never the queue.</p>
+      <dl class="capacity-stats">
+        <div>
+          <svg class="cap-icon" viewBox="0 0 28 28"><path d="M9,10 Q14,4 19,10"/><path d="M5,10 L23,10 L20,23 L8,23 Z"/><line x1="10" y1="10" x2="11.5" y2="23"/><line x1="18" y1="10" x2="16.5" y2="23"/></svg>
+          <dd>11<small>kg+</small></dd>
+          <dt>Per trip</dt>
+        </div>
+        <div>
+          <svg class="cap-icon" viewBox="0 0 28 28"><path d="M4.98,10.72 Q7.28,4.40 14,4.40 M14,4.40 Q20.72,4.40 23.02,10.72"/><path d="M21.09,9.08 L23.02,10.72 L23.44,8.22"/><path d="M23.02,17.28 Q20.72,23.60 14,23.60 M14,23.60 Q7.28,23.60 4.98,17.28"/><path d="M6.91,18.92 L4.98,17.28 L4.56,19.78"/></svg>
+          <dd>120<small>×</small></dd>
+          <dt>Cycles a day</dt>
+        </div>
+      </dl>
+      <p class="kicker">Capacity was never the bottleneck. Access is.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE FARM WE'RE BUILDING FOR ============ -->
+<section id="vision" class="dark">
+  <div class="wrap wide">
+    <p class="eyebrow">06. The farm we're building for</p>
+    <h2>Half farmer, half engineer, half the effort.</h2>
+    <p class="soft">The farmer we design for owns their ground. Their working day looks less like stooping down a row and more like running a flight line: check the machines over, plan the routes, read what came back off the field, fix what broke. Crop expertise and mechanical competence in the same person.</p>
+    <p class="soft">One operator, one farm. A fleet that does the walking. That's the direction of travel. Mk3 follows a single worker today. Coordinated multi-machine operation is the step after it.</p>
+
+    <figure class="plan">
+      <svg viewBox="0 0 1000 540" role="img" aria-labelledby="plantitle plandesc">
+        <title id="plantitle">Plan view of a field worked by one operator and several machines</title>
+        <desc id="plandesc">A top-down schematic of a field. Parallel ridges run vertically with furrows between them. One operator is marked in red in a central furrow. Five machines are distributed through the other furrows, with dashed routes running down to a collection point along the bottom edge.</desc>
+
+        <!-- ridges -->
+        <g class="plan-ridge">
+          <rect x="58"  y="40" width="80" height="360" rx="3"/>
+          <rect x="192" y="40" width="80" height="360" rx="3"/>
+          <rect x="326" y="40" width="80" height="360" rx="3"/>
+          <rect x="460" y="40" width="80" height="360" rx="3"/>
+          <rect x="594" y="40" width="80" height="360" rx="3"/>
+          <rect x="728" y="40" width="80" height="360" rx="3"/>
+          <rect x="862" y="40" width="80" height="360" rx="3"/>
+        </g>
+
+        <!-- routes out to the collection strip -->
+        <g class="plan-path">
+          <path d="M165,300 V446 H470"/>
+          <path d="M567,150 V446 H500"/>
+          <path d="M835,262 V446 H530"/>
+        </g>
+
+        <!-- collection point -->
+        <rect class="plan-depot" x="420" y="430" width="160" height="46" rx="4"/>
+        <text class="plan-label" x="500" y="502" text-anchor="middle">COLLECTION</text>
+
+        <!-- machines -->
+        <g class="plan-mach">
+          <rect x="156" y="286" width="18" height="34" rx="5"/>
+          <rect x="290" y="196" width="18" height="34" rx="5"/>
+          <rect x="558" y="136" width="18" height="34" rx="5"/>
+          <rect x="692" y="330" width="18" height="34" rx="5"/>
+          <rect x="826" y="248" width="18" height="34" rx="5"/>
+        </g>
+
+        <!-- the operator -->
+        <circle class="plan-worker" cx="433" cy="212" r="12"/>
+        <line class="plan-lead" x1="433" y1="212" x2="433" y2="96"/>
+        <text class="plan-label" x="433" y="84" text-anchor="middle">OPERATOR</text>
+      </svg>
+      <figcaption><span>Plan view: one operator, five machines</span><span>Direction of travel, not current spec</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ THE NAME ============ -->
+<section id="name" class="dark">
+  <div class="wrap two-col">
+    <div>
+      <img class="name-mark" src="assets/mark-paper.svg" alt="" width="92" height="92">
+      <p class="eyebrow">07. The name</p>
+      <h2>茂羅</h2>
+      <p class="soft" style="margin-top:18px">Mora is written with two hanja (한자), chosen to hold both halves of the company at once: what we are trying to grow, and what we are building to grow it with.</p>
+      <p class="soft">Read together, 茂羅 is <strong>a network of luxuriant growth</strong>. That's also a fair description of a field with our machines working it. The two syllables were picked to stay easy to say in any language.</p>
+      <p class="eyebrow" style="margin-top:26px">Engineered Abundance</p>
+    </div>
+    <div class="hanja">
+      <div>
+        <span class="glyph">茂</span>
+        <span class="rd">무성할 무 · flourishing · abundant</span>
+        <p>The agricultural objective. Crop health, yield, and the ecological vitality of the ground it came out of.</p>
+      </div>
+      <div>
+        <span class="glyph">羅</span>
+        <span class="rd">벌일 라 · network · grid</span>
+        <p>The technological foundation. Robot fleets, sensor arrays, field mapping, and hardware that works as one system.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="band">
+  <div class="wrap two-col">
+    <div>
+      <p class="eyebrow">08. Contact</p>
+      <h2>The Mk3 design is complete. We are building the first field unit.</h2>
+      <p>If you farm 밭 crops, distribute agricultural equipment in Korea, or invest in hard engineering, we would like to hear from you.</p>
+    </div>
+    <div class="contact-links">
+      <p><a href="mailto:contact.morarobotics@gmail.com"><svg class="contact-icon" viewBox="0 0 28 28"><rect x="4" y="7" width="20" height="14" rx="1.5"/><path d="M5,8 L14,16 L23,8"/></svg>contact.morarobotics@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/company/morarobotics" target="_blank" rel="noopener"><svg class="contact-icon" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12"/><line x1="10" y1="12.5" x2="10" y2="19"/><line x1="10" y1="8.6" x2="10" y2="8.8"/><path d="M14.5,19 L14.5,13 Q16.75,11.3 19,13 L19,19"/></svg>LinkedIn</a></p>
+      <p class="place">Seoul, Republic of Korea</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-mark"><img class="mark-icon small" src="assets/mark-field.svg" alt="" width="18" height="18">© 2026 Mora Robotics 茂羅</span>
+    <span>Engineered Abundance</span>
+  </div>
+</footer>
+
+<script type="module" src="machine.js"></script>
+</body>
+</html>
