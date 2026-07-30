@@ -145,6 +145,13 @@ html[lang="ko"] .btn{ font-family:var(--body); letter-spacing:.04em; }
    GENERIC SECTION
    ============================================================ */
 section{ padding-block: clamp(56px, 8vw, 104px); }
+#why-field{ padding-bottom: clamp(28px, 4vw, 56px); }
+#machine{ padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 56px); }
+#method{ padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 56px); }
+#capacity{ padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 56px); }
+#vision{ padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(16px, 2.5vw, 32px); }
+#name{ padding-top: clamp(16px, 2.5vw, 32px); padding-bottom: clamp(28px, 4vw, 56px); }
+#contact{ padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 56px); }
 section h2{ font-size: clamp(28px, 3.6vw, 46px); max-width: 20ch; margin-bottom:26px; }
 html[lang="ko"] section h2{ max-width: 24ch; }
 .two-col{ display:grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items:start; }
@@ -201,13 +208,13 @@ html[lang="ko"] .kicker{ font-family:var(--body); }
 .kicker-shared{ text-align:center; font-size:17px; margin:40px 0 0; padding-top:28px; border-top:1px solid rgba(20,24,26,.16); }
 
 /* ---- the name / hanja ---- */
-.hanja{ display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:36px; }
-.hanja div{ border-top:2px solid rgba(237,234,227,.3); padding-top:20px; }
+.hanja{ display:grid; grid-template-columns: 2fr 1fr 1fr; gap: clamp(28px, 5vw, 56px); margin-top:36px; align-items:stretch; }
+.hanja > div{ border-top:2px solid rgba(237,234,227,.3); padding-top:20px; }
 .hanja .glyph{ font-size:76px; line-height:1; font-family:serif; display:block; margin-bottom:14px; }
 .hanja .rd{ font-family:var(--data); font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:rgba(237,234,227,.6); display:block; margin-bottom:10px; }
 html[lang="ko"] .hanja .rd{ font-family:var(--body); letter-spacing:.06em; font-size:13.5px; }
-.hanja p{ font-size:16px; color:rgba(237,234,227,.86); margin:0; }
-@media (max-width: 620px){ .hanja{ grid-template-columns:1fr; } }
+.hanja > div:not(.hanja-lead) p{ font-size:16px; color:rgba(237,234,227,.86); margin:0; }
+@media (max-width: 860px){ .hanja{ grid-template-columns:1fr; } }
 
 /* ---- contact ---- */
 .contact-links{ font-family:var(--data); font-size:clamp(17px,2vw,22px); line-height:2; }
@@ -253,7 +260,9 @@ html[lang="ko"] .stats-light dt{ font-family:var(--body); letter-spacing:.04em; 
 /* ============================================================
    PLAN VIEW — the vision figure (quieter than the hero drawing)
    ============================================================ */
-.plan{ margin:44px 0 0; }
+.vision-layout{ display:grid; grid-template-columns:1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items:start; }
+@media (max-width: 860px){ .vision-layout{ grid-template-columns:1fr; } }
+.plan{ margin:0; }
 .plan svg{ width:100%; height:auto; display:block; }
 .plan figcaption{
   font-family:var(--data); font-size:11.5px; letter-spacing:.1em; text-transform:uppercase;
@@ -374,7 +383,9 @@ html[lang="ko"] .plan figcaption{ font-family:var(--body); letter-spacing:.04em;
 .mark-icon{ display:block; flex-shrink:0; }
 .foot-mark{ display:inline-flex; align-items:center; gap:9px; }
 .mark-icon.small{ opacity:.85; }
-.name-mark{ display:block; margin-bottom:30px; }
+.name-mark{ display:block; width: clamp(40px, 4.4vw, 56px); height:auto; flex-shrink:0; }
+.name-title{ display:flex; align-items:center; gap:16px; margin-bottom:26px; }
+.name-title h2{ margin:0; }
 
 /* ============================================================
    SPEC / STEP / CAPACITY ICONS
