@@ -52,9 +52,18 @@
 
 <!-- ============ HERO ============ -->
 <div class="hero">
-  <div class="wrap">
-    <div>
-      <p class="slogan">모라 로보틱스 · 풍요를 설계하다</p>
+  <div class="hero-grid">
+
+    <!-- 실제 CAD 도면: 등각도(주), 스크롤 위치에 따라 크로스페이드 -->
+    <figure class="mk3-figure mk3-figure--iso">
+      <div class="mk3-stage">
+        <img class="mk3-img" data-state="open" src="../assets/iso-open.png" alt="모라 Mk3 등각도, 적재함이 기울어진 상태" width="2000" height="2000">
+        <img class="mk3-img" data-state="closed" src="../assets/iso-closed.png" alt="모라 Mk3 등각도, 적재함이 닫힌 상태" width="2000" height="2000" style="transform:translate(5.3%,4.2%)">
+      </div>
+    </figure>
+
+    <div class="hero-copy">
+      <p class="slogan">모라 로보틱스<br>풍요를 설계하다</p>
       <h1>고랑은 275 mm.<br>기계는 <em>205 mm</em>.</h1>
       <p class="lede">모라는 밭작물 재배를 위한 자율주행 농업 로봇을 만듭니다. 작업자는 로봇에 바로 담기만 하면 됩니다. 가득 차면 스스로 밭을 빠져나가 하역하고 다시 돌아옵니다.</p>
       <p class="lede">바퀴 달린 농기계가 들어갈 수 없는 고랑을 지나갑니다.</p>
@@ -64,139 +73,81 @@
       </div>
     </div>
 
-    <!-- 실척 단면도. SVG 2단위 = 1 mm -->
-    <figure class="figure">
-      <svg viewBox="0 0 1000 1150" role="img" aria-labelledby="figtitle figdesc">
-        <title id="figtitle">275 mm 고랑에 들어간 모라 Mk3 단면도</title>
-        <desc id="figdesc">실척 단면도입니다. 고랑 바닥 폭은 275 mm, 기계의 궤도 폭은 205 mm로 양쪽에 각각 35 mm의 여유가 있습니다. 이랑 높이는 100 mm이며 기계 하부는 고랑 바닥에서 76 mm 떠 있습니다.</desc>
-        <defs>
-          <pattern id="hatch" width="14" height="14" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-            <line x1="0" y1="0" x2="0" y2="14" stroke="#5E3826" stroke-width="3"/>
-          </pattern>
-        </defs>
-
-        <g>
-          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="#7A4A32"/>
-          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="url(#hatch)" opacity=".22"/>
-          <path d="M0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806" fill="none" stroke="#3F2418" stroke-width="4"/>
-        </g>
-
-        <g class="anim-machine">
-          <rect class="machine-shell" x="216" y="124" width="34" height="330" rx="4"/>
-          <rect class="machine-shell" x="750" y="124" width="34" height="330" rx="4"/>
-          <rect class="machine-shell" x="250" y="252" width="500" height="396" rx="5"/>
-          <line class="machine-part" x1="250" y1="316" x2="750" y2="316"/>
-          <rect class="machine-shell" x="385" y="648" width="230" height="200" rx="6"/>
-          <line class="machine-part" x1="337" y1="800" x2="663" y2="800"/>
-          <circle class="machine-shell" cx="337" cy="800" r="17"/>
-          <circle class="machine-shell" cx="663" cy="800" r="17"/>
-          <rect class="machine-shell" x="295" y="724" width="84" height="276" rx="10"/>
-          <rect class="machine-shell" x="621" y="724" width="84" height="276" rx="10"/>
-          <g stroke="#14181A" stroke-width="3">
-            <line x1="303" y1="1000" x2="303" y2="1012"/><line x1="325" y1="1000" x2="325" y2="1012"/>
-            <line x1="349" y1="1000" x2="349" y2="1012"/><line x1="371" y1="1000" x2="371" y2="1012"/>
-            <line x1="629" y1="1000" x2="629" y2="1012"/><line x1="651" y1="1000" x2="651" y2="1012"/>
-            <line x1="675" y1="1000" x2="675" y2="1012"/><line x1="697" y1="1000" x2="697" y2="1012"/>
-          </g>
-        </g>
-
-        <line class="centerline anim-dim" x1="500" y1="60" x2="500" y2="1120"/>
-
-        <g class="anim-dim">
-          <path class="dimline" d="M216,86 H784"/>
-          <path class="dimtick" d="M216,74 V98 M784,74 V98"/>
-          <text class="dimtext" x="500" y="66" text-anchor="middle">284</text>
-          <text class="dimunit" x="822" y="93">mm 전폭</text>
-
-          <path class="dimline" d="M120,806 V1000"/>
-          <path class="dimtick" d="M108,806 H132 M108,1000 H132"/>
-          <text class="dimtext" x="146" y="912">100</text>
-          <text class="dimunit" x="146" y="938">mm 이랑</text>
-
-          <path class="dimline" d="M500,848 V1000"/>
-          <path class="dimtick" d="M488,848 H512 M488,1000 H512"/>
-          <text class="dimtext" x="524" y="932">76</text>
-          <text class="dimunit" x="524" y="956">mm 지상고</text>
-
-          <path class="dimline" d="M295,1058 H705"/>
-          <path class="dimtick" d="M295,1046 V1070 M705,1046 V1070"/>
-          <text class="dimtext" x="500" y="1050" text-anchor="middle">205</text>
-          <text class="dimunit" x="722" y="1065">mm 궤도</text>
-
-          <path class="dimline" d="M225,1118 H775"/>
-          <path class="dimtick" d="M225,1106 V1130 M775,1106 V1130"/>
-          <text class="dimtext" x="500" y="1110" text-anchor="middle">275</text>
-          <text class="dimunit" x="792" y="1125">mm 고랑</text>
-        </g>
-
-        <g class="hot anim-hot">
-          <path class="dimline" d="M225,968 H295"/>
-          <path class="dimtick" d="M225,956 V980 M295,956 V980"/>
-          <text class="dimtext" x="260" y="946" text-anchor="middle">35</text>
-          <path class="dimline" d="M705,968 H775"/>
-          <path class="dimtick" d="M705,956 V980 M775,956 V980"/>
-          <text class="dimtext" x="740" y="946" text-anchor="middle">35</text>
-        </g>
-      </svg>
-      <figcaption><span>모라 Mk3, 단면 A–A</span><span>축척 1:2.5</span></figcaption>
+    <!-- 보조: 치수 참조 도면, 동일한 크로스페이드 -->
+    <figure class="mk3-figure mk3-figure--dim">
+      <div class="mk3-stage">
+        <img class="mk3-img" data-state="open" src="../assets/dim-open.png" alt="모라 Mk3 치수도, 적재함이 기울어진 상태" width="2000" height="2000">
+        <img class="mk3-img" data-state="closed" src="../assets/dim-closed.png" alt="모라 Mk3 치수도, 적재함이 닫힌 상태" width="2000" height="2000" style="transform:translate(1.6%,6.9%)">
+      </div>
     </figure>
+
   </div>
 </div>
 
-<!-- ============ 왜 지금인가 ============ -->
-<section id="why" class="band">
+<script>
+(function(){
+  var imgs = document.querySelectorAll('.mk3-img');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var state = 'open';
+
+  function apply(){
+    imgs.forEach(function(img){
+      img.style.opacity = img.dataset.state === state ? 1 : 0;
+    });
+  }
+  apply();
+
+  if (reduce) return;
+
+  setInterval(function(){
+    state = state === 'open' ? 'closed' : 'open';
+    apply();
+  }, 5000);
+})();
+</script>
+
+<!-- ============ 왜 지금인가 + 밭 ============ -->
+<section class="band">
   <div class="wrap">
     <div class="two-col">
-      <div>
+      <div id="why">
         <p class="eyebrow">01. 왜 지금인가</p>
         <h2>밭은 채워지는 속도보다 빠르게 비어갑니다.</h2>
-        <p>한국의 합계출산율은 세계 최저입니다. 농촌의 숫자는 더 뚜렷합니다. 농가 인구의 절반 이상이 65세를 넘겼고, 40세 미만 경영주는 백 명 중 한 명 수준입니다.</p>
+        <p>한국의 합계출산율은 세계 최저입니다. 농가 인구의 절반 이상이 65세를 넘겼고, 40세 미만 경영주는 백 명 중 한 명 수준입니다.</p>
+        <p>문화도 반대 방향을 가리킵니다. 시험을 치고 서울로 가서 대기업에 들어가는 것이 오랫동안 정답이었고, 농사는 그 정답으로 이어지지 않았을 때의 선택지였습니다.</p>
+        <p>그 세대를 다시 맨손으로 이랑에 세우는 것은 계획이 아닙니다. 일의 형태 자체가 바뀌어야 합니다.</p>
+        <dl class="stats-light stats-light--compact">
+          <div>
+            <dt>65세 이상 농가 인구</dt>
+            <dd>52<small>%</small></dd>
+          </div>
+          <div>
+            <dt>40세 미만 농가 경영주</dt>
+            <dd>약 1<small>%</small></dd>
+          </div>
+          <div>
+            <dt>합계출산율</dt>
+            <dd>0.75<small>명</small></dd>
+          </div>
+        </dl>
+        <p class="note">출처: 통계청. 인용 전 최신 농림어업조사 결과로 각 수치를 확인하십시오.</p>
       </div>
-      <div>
-        <p>문화는 정반대를 가리킵니다. 시험을 치고, 서울로 가고, 대기업에 들어가는 것이 오랫동안 정답이었습니다. 농업은 천장이 있는 직업으로 소개된 적이 없습니다. 다른 길이 잘 풀리지 않았을 때의 선택지로 이야기되었을 뿐입니다.</p>
-        <p>이 흐름이 저절로 뒤집힐 것이라고 보지 않습니다. 한 세대를 다시 맨손으로 이랑에 세우는 것은 계획이 아닙니다. 일의 형태 자체가 바뀌어야 합니다.</p>
-        <p class="kicker">한국 농업에는 이랑을 오가는 기계, 그리고 그것을 운용하는 사람이 필요합니다.</p>
+      <div id="field">
+        <p class="eyebrow">02. 밭</p>
+        <h2>이렇게 좁은 고랑에는 다른 기계가 들어가지 못합니다.</h2>
+        <p>국내 농업 로봇 제안서 대부분은 고랑 폭 400~600 mm, 이랑 높이 200~400 mm에서 출발합니다. 직접 조사해 보니 고랑은 275 mm, 이랑은 100 mm에 가까웠습니다. 폭은 절반, 높이는 4분의 1 수준입니다.</p>
+        <p>넓은 지형에 맞춘 국내 인증 추종형 운반 로봇들이 이렇게 좁은 고랑에는 애초에 들어가지 못하는 이유가 여기에 있습니다.</p>
+        <table class="measure">
+          <thead><tr><th>치수</th><th>통상 가정</th><th>실측</th></tr></thead>
+          <tbody>
+            <tr><td>고랑 폭</td><td class="assumed">400~600 mm</td><td class="actual">275 mm</td></tr>
+            <tr><td>이랑 높이</td><td class="assumed">200~400 mm</td><td class="actual">100 mm</td></tr>
+          </tbody>
+        </table>
+        <p class="note">모라는 이랑을 타고 넘지 않고 고랑 <em>안에서</em> 주행합니다. 이 높이에서 타고 넘으면 전폭이 500 mm를 넘고, 더 중요한 경사 안정성을 잃게 됩니다.</p>
       </div>
     </div>
-    <dl class="stats-light">
-      <div>
-        <dt>65세 이상 농가 인구 비율</dt>
-        <dd>52<small>%</small></dd>
-      </div>
-      <div>
-        <dt>40세 미만 농가 경영주</dt>
-        <dd>약 1<small>%</small></dd>
-      </div>
-      <div>
-        <dt>합계출산율</dt>
-        <dd>0.75<small>명</small></dd>
-      </div>
-    </dl>
-    <p class="note">출처: 통계청. 인용 전 최신 농림어업조사 결과로 각 수치를 확인하십시오.</p>
-  </div>
-</section>
-
-<!-- ============ 밭 ============ -->
-<section id="field">
-  <div class="wrap two-col">
-    <div>
-      <p class="eyebrow">02. 밭</p>
-      <h2>이렇게 좁은 고랑에는 다른 기계가 들어가지 못합니다.</h2>
-      <p>고랑과 이랑의 치수는 작물과 농가에 따라 다릅니다. 모든 밭에 적용되는 하나의 숫자는 없습니다. 하지만 국내 농업 로봇 제안서 대부분은, 저희의 초기안을 포함해서, 비슷한 범위에서 출발합니다. 고랑 폭 400~600 mm, 이랑 높이 200~400 mm입니다.</p>
-      <p>그래서 여러 밭작물을 대상으로 직접 나가서 재봤습니다. 실제로는 그 가정보다 좁고 낮았습니다. 고랑은 275 mm에 가까웠고, 이랑은 100 mm에 가까웠습니다. 폭은 절반, 높이는 4분의 1 수준입니다.</p>
-      <p>이미 국내 인증을 받은 추종형 운반 로봇들이 과수원 규격의 바퀴 방식인 이유가 여기에 있습니다. 훌륭한 기계들이지만, 이렇게 좁은 고랑에는 애초에 들어가지 못합니다.</p>
-    </div>
-    <div>
-      <table class="measure">
-        <thead><tr><th>치수</th><th>통상 가정</th><th>실측</th></tr></thead>
-        <tbody>
-          <tr><td>고랑 폭</td><td class="assumed">400~600 mm</td><td class="actual">275 mm</td></tr>
-          <tr><td>이랑 높이</td><td class="assumed">200~400 mm</td><td class="actual">100 mm</td></tr>
-        </tbody>
-      </table>
-      <p class="note">위 수치는 여러 밭작물 유형을 조사한 결과입니다. 실제 치수는 농가와 작물에 따라 달라질 수 있습니다.</p>
-      <p class="note">모라는 이랑을 타고 넘지 않고 고랑 <em>안에서</em> 주행합니다. 이 정도 이랑 높이에서 타고 넘으려면 전폭이 500 mm를 넘어가고 무게중심이 높아져, 더 중요한 경사 안정성을 잃게 됩니다.</p>
-    </div>
+    <p class="kicker kicker-shared">한국 농업에는 이랑을 오가는 기계, 그리고 그것을 운용하는 사람이 필요합니다.</p>
   </div>
 </section>
 
@@ -322,9 +273,12 @@
         </g>
 
         <g class="plan-path">
-          <path d="M165,300 V446 H470"/>
-          <path d="M567,150 V446 H500"/>
-          <path d="M835,262 V446 H530"/>
+          <path d="M165,453 H835"/>
+          <path d="M165,300 V453"/>
+          <path d="M299,210 V453"/>
+          <path d="M567,150 V453"/>
+          <path d="M701,344 V453"/>
+          <path d="M835,262 V453"/>
         </g>
 
         <rect class="plan-depot" x="420" y="430" width="160" height="46" rx="4"/>

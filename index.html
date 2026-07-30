@@ -53,9 +53,18 @@
 
 <!-- ============ HERO ============ -->
 <div class="hero">
-  <div class="wrap">
-    <div>
-      <p class="slogan">Mora Robotics · Engineered Abundance</p>
+  <div class="hero-grid">
+
+    <!-- SIGNATURE: real CAD engineering drawing, isometric (primary), crossfaded by scroll position. -->
+    <figure class="mk3-figure mk3-figure--iso">
+      <div class="mk3-stage">
+        <img class="mk3-img" data-state="open" src="assets/iso-open.png" alt="Mora Mk3, isometric view, bed raised for tipping" width="2000" height="2000">
+        <img class="mk3-img" data-state="closed" src="assets/iso-closed.png" alt="Mora Mk3, isometric view, bed lowered for loading" width="2000" height="2000" style="transform:translate(5.3%,4.2%)">
+      </div>
+    </figure>
+
+    <div class="hero-copy">
+      <p class="slogan">Mora Robotics<br>Engineered Abundance</p>
       <h1>A 275 mm furrow.<br>A <em>205 mm</em> machine.</h1>
       <p class="lede">Mora builds autonomous field robots for Korean dry fields. The worker picks straight into the machine. When it is full, it drives itself out, tips its load, and comes back.</p>
       <p class="lede">It fits down rows no wheeled equipment can enter.</p>
@@ -65,139 +74,81 @@
       </div>
     </div>
 
-    <!-- SIGNATURE: true-scale section drawing. 2 SVG units = 1 mm. -->
-    <figure class="figure">
-      <svg viewBox="0 0 1000 1150" role="img" aria-labelledby="figtitle figdesc">
-        <title id="figtitle">Cross-section of the Mora Mk3 sitting inside a 275 mm furrow</title>
-        <desc id="figdesc">A scale section drawing. The furrow floor measures 275 mm across. The machine tracks measure 205 mm across, leaving 35 mm of clearance on each side. The ridges are 100 mm tall and the machine belly sits 76 mm above the furrow floor.</desc>
-        <defs>
-          <pattern id="hatch" width="14" height="14" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-            <line x1="0" y1="0" x2="0" y2="14" stroke="#5E3826" stroke-width="3"/>
-          </pattern>
-        </defs>
-
-        <g>
-          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="#7A4A32"/>
-          <path d="M0,1150 L0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806 L1000,1150 Z" fill="url(#hatch)" opacity=".22"/>
-          <path d="M0,806 Q64,772 132,792 Q194,808 225,884 L225,1000 L775,1000 L775,884 Q806,808 868,792 Q936,772 1000,806" fill="none" stroke="#3F2418" stroke-width="4"/>
-        </g>
-
-        <g class="anim-machine">
-          <rect class="machine-shell" x="216" y="124" width="34" height="330" rx="4"/>
-          <rect class="machine-shell" x="750" y="124" width="34" height="330" rx="4"/>
-          <rect class="machine-shell" x="250" y="252" width="500" height="396" rx="5"/>
-          <line class="machine-part" x1="250" y1="316" x2="750" y2="316"/>
-          <rect class="machine-shell" x="385" y="648" width="230" height="200" rx="6"/>
-          <line class="machine-part" x1="337" y1="800" x2="663" y2="800"/>
-          <circle class="machine-shell" cx="337" cy="800" r="17"/>
-          <circle class="machine-shell" cx="663" cy="800" r="17"/>
-          <rect class="machine-shell" x="295" y="724" width="84" height="276" rx="10"/>
-          <rect class="machine-shell" x="621" y="724" width="84" height="276" rx="10"/>
-          <g stroke="#14181A" stroke-width="3">
-            <line x1="303" y1="1000" x2="303" y2="1012"/><line x1="325" y1="1000" x2="325" y2="1012"/>
-            <line x1="349" y1="1000" x2="349" y2="1012"/><line x1="371" y1="1000" x2="371" y2="1012"/>
-            <line x1="629" y1="1000" x2="629" y2="1012"/><line x1="651" y1="1000" x2="651" y2="1012"/>
-            <line x1="675" y1="1000" x2="675" y2="1012"/><line x1="697" y1="1000" x2="697" y2="1012"/>
-          </g>
-        </g>
-
-        <line class="centerline anim-dim" x1="500" y1="60" x2="500" y2="1120"/>
-
-        <g class="anim-dim">
-          <path class="dimline" d="M216,86 H784"/>
-          <path class="dimtick" d="M216,74 V98 M784,74 V98"/>
-          <text class="dimtext" x="500" y="66" text-anchor="middle">284</text>
-          <text class="dimunit" x="822" y="93">mm overall</text>
-
-          <path class="dimline" d="M120,806 V1000"/>
-          <path class="dimtick" d="M108,806 H132 M108,1000 H132"/>
-          <text class="dimtext" x="146" y="912">100</text>
-          <text class="dimunit" x="146" y="938">mm ridge</text>
-
-          <path class="dimline" d="M500,848 V1000"/>
-          <path class="dimtick" d="M488,848 H512 M488,1000 H512"/>
-          <text class="dimtext" x="524" y="932">76</text>
-          <text class="dimunit" x="524" y="956">mm belly</text>
-
-          <path class="dimline" d="M295,1058 H705"/>
-          <path class="dimtick" d="M295,1046 V1070 M705,1046 V1070"/>
-          <text class="dimtext" x="500" y="1050" text-anchor="middle">205</text>
-          <text class="dimunit" x="722" y="1065">mm track</text>
-
-          <path class="dimline" d="M225,1118 H775"/>
-          <path class="dimtick" d="M225,1106 V1130 M775,1106 V1130"/>
-          <text class="dimtext" x="500" y="1110" text-anchor="middle">275</text>
-          <text class="dimunit" x="792" y="1125">mm furrow</text>
-        </g>
-
-        <g class="hot anim-hot">
-          <path class="dimline" d="M225,968 H295"/>
-          <path class="dimtick" d="M225,956 V980 M295,956 V980"/>
-          <text class="dimtext" x="260" y="946" text-anchor="middle">35</text>
-          <path class="dimline" d="M705,968 H775"/>
-          <path class="dimtick" d="M705,956 V980 M775,956 V980"/>
-          <text class="dimtext" x="740" y="946" text-anchor="middle">35</text>
-        </g>
-      </svg>
-      <figcaption><span>Mora Mk3, section A–A</span><span>Scale 1:2.5</span></figcaption>
+    <!-- SECONDARY: dimensioned reference drawing, same crossfade. -->
+    <figure class="mk3-figure mk3-figure--dim">
+      <div class="mk3-stage">
+        <img class="mk3-img" data-state="open" src="assets/dim-open.png" alt="Mora Mk3, dimensioned side view, bed raised" width="2000" height="2000">
+        <img class="mk3-img" data-state="closed" src="assets/dim-closed.png" alt="Mora Mk3, dimensioned side view, bed lowered" width="2000" height="2000" style="transform:translate(1.6%,6.9%)">
+      </div>
     </figure>
+
   </div>
 </div>
 
-<!-- ============ WHY NOW ============ -->
-<section id="why" class="band">
+<script>
+(function(){
+  var imgs = document.querySelectorAll('.mk3-img');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var state = 'open';
+
+  function apply(){
+    imgs.forEach(function(img){
+      img.style.opacity = img.dataset.state === state ? 1 : 0;
+    });
+  }
+  apply();
+
+  if (reduce) return;
+
+  setInterval(function(){
+    state = state === 'open' ? 'closed' : 'open';
+    apply();
+  }, 5000);
+})();
+</script>
+
+<!-- ============ WHY NOW + THE FIELD ============ -->
+<section class="band">
   <div class="wrap">
     <div class="two-col">
-      <div>
+      <div id="why">
         <p class="eyebrow">01. Why now</p>
         <h2>The fields are emptying faster than anyone is replacing them.</h2>
-        <p>Korea has the lowest fertility rate in the world. In the countryside the arithmetic is starker still: more than half the people living on Korean farms are past 65, and roughly one farm operator in a hundred is under 40.</p>
+        <p>Korea has the lowest fertility rate in the world. More than half the people living on Korean farms are past 65, and roughly one farm operator in a hundred is under 40.</p>
+        <p>The culture points the other way too. A generation was raised to sit the exam, move to Seoul, and take a job at a large company, not to run a farm.</p>
+        <p>Persuading that generation back to the rows by hand is not a plan. The work itself has to change shape.</p>
+        <dl class="stats-light stats-light--compact">
+          <div>
+            <dt>Farm population aged 65+</dt>
+            <dd>52<small>%</small></dd>
+          </div>
+          <div>
+            <dt>Farm operators under 40</dt>
+            <dd>~1<small>%</small></dd>
+          </div>
+          <div>
+            <dt>National fertility rate</dt>
+            <dd>0.75<small>births/woman</small></dd>
+          </div>
+        </dl>
+        <p class="note">Figures from Statistics Korea (통계청). Verify against the current 농림어업조사 release before quoting.</p>
       </div>
-      <div>
-        <p>The culture points hard the other way. A generation was raised to sit the exam, move to Seoul, and take a job at a large company. Farming was never presented as a career with a ceiling. It was presented as what you do when the other path doesn't work out.</p>
-        <p>We don't think that reverses on its own, and persuading a generation to go back to the rows by hand is not a plan. The work itself has to change shape.</p>
-        <p class="kicker">Korean farming needs machines that work the rows, and the people who run them.</p>
+      <div id="field">
+        <p class="eyebrow">02. The field</p>
+        <h2>No other machine fits in a furrow this narrow.</h2>
+        <p>Most field robotics proposals assume furrows 400–600 mm wide and ridges 200–400 mm tall. Our own survey found furrows closer to 275 mm and ridges closer to 100 mm, roughly half the width and a quarter the height.</p>
+        <p>That is why Korea's existing follow-and-discharge robots, built for wider terrain, cannot enter a furrow this narrow.</p>
+        <table class="measure">
+          <thead><tr><th>Dimension</th><th>Assumed</th><th>Measured</th></tr></thead>
+          <tbody>
+            <tr><td>Furrow width</td><td class="assumed">400–600 mm</td><td class="actual">275 mm</td></tr>
+            <tr><td>Ridge height</td><td class="assumed">200–400 mm</td><td class="actual">100 mm</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Mora runs <em>inside</em> the furrow, never straddling a ridge. Straddling at this height would push any machine past 500 mm wide and cost it the slope stability that matters more.</p>
       </div>
     </div>
-    <dl class="stats-light">
-      <div>
-        <dt>Farm population aged 65 or over</dt>
-        <dd>52<small>%</small></dd>
-      </div>
-      <div>
-        <dt>Farm operators under 40</dt>
-        <dd>~1<small>%</small></dd>
-      </div>
-      <div>
-        <dt>National fertility rate</dt>
-        <dd>0.75<small>births per woman</small></dd>
-      </div>
-    </dl>
-    <p class="note">Figures from Statistics Korea (통계청). Verify each against the current 농림어업조사 release before quoting.</p>
-  </div>
-</section>
-
-<!-- ============ THE FIELD ============ -->
-<section id="field">
-  <div class="wrap two-col">
-    <div>
-      <p class="eyebrow">02. The field</p>
-      <h2>No other machine fits in a furrow this narrow.</h2>
-      <p>Furrow and ridge dimensions vary by crop and by farm. There's no single number that covers every Korean dry field. But most field robotics proposals, including our own early draft, start from a similar rough range: furrows 400 to 600 mm wide, ridges 200 to 400 mm tall.</p>
-      <p>So we surveyed a range of dry-field crops ourselves. What we found ran narrower and flatter than that starting assumption: furrows closer to 275 mm, ridges closer to 100 mm. Roughly half the width, a quarter the height.</p>
-      <p>That gap is why the follow-and-discharge robots already certified in Korea are orchard-sized and wheeled. They're excellent machines, built for wider terrain. They can't enter a furrow this narrow.</p>
-    </div>
-    <div>
-      <table class="measure">
-        <thead><tr><th>Dimension</th><th>Assumed</th><th>Measured</th></tr></thead>
-        <tbody>
-          <tr><td>Furrow width</td><td class="assumed">400–600 mm</td><td class="actual">275 mm</td></tr>
-          <tr><td>Ridge height</td><td class="assumed">200–400 mm</td><td class="actual">100 mm</td></tr>
-        </tbody>
-      </table>
-      <p class="note">Figures reflect a survey across several dry-field crop types. Exact dimensions vary by farm and crop.</p>
-      <p class="note">Mora runs <em>inside</em> the furrow, never straddling a ridge. At this height, straddling would push any machine past 500 mm wide and raise its centre of gravity enough to lose the slope stability that matters more.</p>
-    </div>
+    <p class="kicker kicker-shared">Korean farming needs machines that work the rows, and the people who run them.</p>
   </div>
 </section>
 
@@ -323,11 +274,16 @@
           <rect x="862" y="40" width="80" height="360" rx="3"/>
         </g>
 
-        <!-- routes out to the collection strip -->
+        <!-- routes out to the collection strip: one shared horizontal line
+             through the depot's vertical centre (y=453), and one vertical
+             line per machine that stops exactly where it meets that line. -->
         <g class="plan-path">
-          <path d="M165,300 V446 H470"/>
-          <path d="M567,150 V446 H500"/>
-          <path d="M835,262 V446 H530"/>
+          <path d="M165,453 H835"/>
+          <path d="M165,300 V453"/>
+          <path d="M299,210 V453"/>
+          <path d="M567,150 V453"/>
+          <path d="M701,344 V453"/>
+          <path d="M835,262 V453"/>
         </g>
 
         <!-- collection point -->
