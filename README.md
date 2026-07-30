@@ -1,6 +1,6 @@
 # morarobotics.com
 
-The Mora Robotics website. Plain HTML and CSS, no build step, no dependencies.
+The MORA Robotics website. Plain HTML and CSS, no build step, no dependencies.
 Hosted free on GitHub Pages.
 
 ## Files
