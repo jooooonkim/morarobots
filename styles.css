@@ -73,6 +73,7 @@ a{ color: inherit; }
 .mark span{ font-size:15px; color: var(--soil); }
 .rail-right{ display:flex; align-items:center; gap:26px; }
 .rail nav{ display:flex; gap:26px; font-family:var(--data); font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; }
+html[lang="ko"] .rail nav{ font-family:var(--body); font-weight:500; letter-spacing:.02em; font-size:13.5px; }
 .rail nav a{ text-decoration:none; color:var(--alu); padding:4px 0; border-bottom:1px solid transparent; }
 .rail nav a:hover, .rail nav a:focus-visible{ color:var(--ink); border-bottom-color:var(--pepper); }
 
